@@ -1,0 +1,49 @@
+.pane {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-right: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.header {
+  padding: 6px 16px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-raised);
+  flex-shrink: 0;
+}
+
+.label {
+  font-size: 11px;
+  color: var(--fg-3);
+  font-family: var(--font-sans);
+}
+
+.editor {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Override CodeMirror to fill height */
+.editor :global(.cm-editor) {
+  height: 100%;
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+
+.editor :global(.cm-scroller) {
+  overflow: auto;
+}
+
+.editor :global(.cm-content) {
+  padding: 16px 0;
+}
+
+.editor :global(.cm-gutters) {
+  background: var(--bg-quiet);
+  border-right: 1px solid var(--border);
+  color: var(--fg-3);
+}

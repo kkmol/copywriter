@@ -1,0 +1,268 @@
+.sidebar {
+  width: 272px;
+  flex-shrink: 0;
+  border-left: 1px solid var(--border);
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* ── Header ── */
+
+.header {
+  padding: 10px 14px 9px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.title {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--fg-2);
+  font-family: var(--font-sans);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.count {
+  font-size: 11px;
+  color: var(--fg-3);
+  font-family: var(--font-sans);
+}
+
+/* ── Scroll ── */
+
+.scroll {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 0 20px;
+}
+
+/* ── Group ── */
+
+.group {
+  margin-bottom: 4px;
+}
+
+.groupHeader {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px 4px;
+}
+
+.groupDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.groupLabel {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--fg-3);
+  font-family: var(--font-sans);
+  flex: 1;
+}
+
+.groupCount {
+  font-size: 10px;
+  color: var(--fg-3);
+  font-family: var(--font-sans);
+  background: var(--bg-quiet);
+  padding: 1px 6px;
+  border-radius: 999px;
+}
+
+/* ── Annotation card ── */
+
+.card {
+  border-left: 3px solid transparent;
+  margin: 0 8px 3px;
+  border-radius: 0 6px 6px 0;
+  overflow: hidden;
+  transition: background 120ms;
+}
+
+.card:not(.cardOpen):hover {
+  background: var(--bg-quiet);
+}
+
+.cardOpen {
+  background: var(--bg-raised);
+  box-shadow: var(--shadow-sm);
+}
+
+.cardHead {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 8px 10px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.cardTitle {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--fg);
+  font-family: var(--font-sans);
+  line-height: 1.3;
+  margin-bottom: 3px;
+}
+
+.cardAnchor {
+  display: block;
+  font-size: 10px;
+  color: var(--fg-3);
+  font-family: var(--font-sans);
+  font-style: italic;
+  line-height: 1.4;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ── Expanded card body ── */
+
+.cardBody {
+  padding: 0 10px 10px;
+}
+
+.explanation {
+  font-size: 11px;
+  color: var(--fg-2);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+  margin: 0 0 10px;
+}
+
+/* ── Rewrite options ── */
+
+.rewrites {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 6px;
+}
+
+.rewrite {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  width: 100%;
+  text-align: left;
+  padding: 7px 9px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  cursor: pointer;
+  transition: all 100ms;
+}
+
+.rewrite:hover {
+  border-color: var(--fg-3);
+}
+
+.rewriteActive {
+  /* color + border set via inline style */
+}
+
+.rewriteLabel {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fg-3);
+  font-family: var(--font-sans);
+  transition: color 100ms;
+}
+
+.rewriteText {
+  font-size: 11px;
+  color: var(--fg-1);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+}
+
+/* ── Regenerate ── */
+
+.rewriteFooter {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+.regenerate {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: transparent;
+  border: none;
+  color: var(--fg-3);
+  font-size: 10px;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: 4px;
+  transition: color 120ms;
+}
+
+.regenerate:hover {
+  color: var(--accent);
+}
+
+/* ── Actions ── */
+
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.dismiss {
+  flex: 1;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--fg-2);
+  font-size: 11px;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: background 120ms;
+}
+
+.dismiss:hover {
+  background: var(--bg-quiet);
+}
+
+.accept {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  background: var(--bg-quiet);
+  color: var(--fg-3);
+  font-size: 11px;
+  font-weight: 500;
+  font-family: var(--font-sans);
+  transition: all 150ms;
+}
+
+.accept:not(:disabled) {
+  color: #fff;
+  cursor: pointer;
+}

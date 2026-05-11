@@ -1,0 +1,475 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+/* Header */
+.header {
+  height: 52px;
+  flex-shrink: 0;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  justify-content: space-between;
+}
+
+.headerLogo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.headerLogoText {
+  font-family: var(--font-serif);
+  font-size: 15px;
+  color: var(--fg);
+  letter-spacing: -0.01em;
+}
+
+.headerSub {
+  font-size: 12px;
+  color: var(--fg-3);
+  font-family: var(--font-sans);
+}
+
+.headerAvatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  border: none;
+  background: var(--hl-teal-700);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Body */
+.body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.heroMark {
+  margin-bottom: 16px;
+  opacity: 0.65;
+}
+
+.heroHeading {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  color: var(--fg);
+  letter-spacing: -0.02em;
+  margin: 0 0 10px;
+  font-weight: 400;
+}
+
+.heroSub {
+  font-size: 14px;
+  color: var(--fg-2);
+  font-family: var(--font-sans);
+  max-width: 380px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Thread */
+.thread {
+  width: 100%;
+  max-width: 680px;
+  flex: 1;
+  overflow-y: auto;
+  padding: 32px 24px 16px;
+}
+
+.msgRow {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+  align-items: flex-start;
+}
+
+.msgRowUser {
+  flex-direction: row-reverse;
+}
+
+.msgAvatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-serif);
+  font-size: 12px;
+}
+
+.msgAvatarUser {
+  background: var(--bg-quiet);
+  color: var(--fg);
+}
+
+.msgAvatarBot {
+  background: var(--hl-teal-700);
+  color: #fff;
+}
+
+.msgContent {
+  max-width: 80%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bubble {
+  padding: 10px 14px;
+  font-size: 13px;
+  line-height: 1.55;
+  font-family: var(--font-sans);
+}
+
+.bubbleUser {
+  border-radius: 12px 12px 4px 12px;
+  background: var(--accent);
+  color: #fff;
+}
+
+.bubbleBot {
+  border-radius: 12px 12px 12px 4px;
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  color: var(--fg-1);
+}
+
+/* Typing dots */
+.typingDots {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  padding: 4px 0;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--fg-3);
+  display: inline-block;
+  animation: ldot 1.2s ease-in-out infinite;
+}
+
+@keyframes ldot {
+  0%, 60%, 100% { opacity: 0.2; transform: scale(0.8); }
+  30%            { opacity: 1;   transform: scale(1);   }
+}
+
+/* Intent card */
+.intentCard {
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+}
+
+.intentCardHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.intentCardIcon {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--hl-teal-50);
+  border: 1px solid var(--hl-teal-100);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+}
+
+.intentCardLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--fg);
+  font-family: var(--font-sans);
+}
+
+.intentCardSummary {
+  font-size: 13px;
+  color: var(--fg-1);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+  margin: 0 0 12px;
+}
+
+.intentCardFollowUp {
+  font-size: 13px;
+  color: var(--fg);
+  font-family: var(--font-serif);
+  font-style: italic;
+  line-height: 1.6;
+  margin: 0 0 12px;
+}
+
+.clarifyOptions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.clarifyOption {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--fg-1);
+  font-size: 12px;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  transition: border-color 120ms, color 120ms;
+}
+
+.clarifyOption:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.launchBtn {
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+
+/* Recent work tiles */
+.tilesWrap {
+  width: 100%;
+  max-width: 680px;
+  padding: 0 24px;
+  margin-top: 20px;
+}
+
+.tilesLabel {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--fg-3);
+  font-family: var(--font-sans);
+  margin: 0 0 10px;
+}
+
+.tilesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.tile {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg-raised);
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--font-sans);
+  transition: border-color 150ms, box-shadow 150ms;
+}
+
+.tile:hover {
+  border-color: var(--hl-teal-400);
+  box-shadow: var(--shadow-sm);
+}
+
+.tileIcon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--hl-teal-50);
+  border: 1px solid var(--hl-teal-100);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.tileBody {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.tileTitle {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--fg);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tileMeta {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: var(--fg-3);
+}
+
+.tileDot {
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+/* Composer */
+.composerWrap {
+  width: 100%;
+  max-width: 680px;
+  padding: 0 24px 32px;
+}
+
+.fileChip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--hl-teal-50);
+  border: 1px solid var(--hl-teal-100);
+  color: var(--accent);
+  font-size: 12px;
+  font-family: var(--font-sans);
+}
+
+.fileChipName {
+  flex: 1;
+  color: var(--fg);
+}
+
+.fileChipRemove {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--fg-3);
+  display: flex;
+  padding: 2px;
+}
+
+.composer {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--bg);
+  box-shadow: var(--shadow-sm);
+  padding: 12px 14px;
+  transition: border-color 120ms, background 120ms;
+}
+
+.composerDrag {
+  border-color: var(--accent);
+  background: var(--hl-teal-50);
+}
+
+.composerInput {
+  width: 100%;
+  border: none;
+  outline: none;
+  resize: none;
+  background: transparent;
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.6;
+  padding: 0;
+}
+
+.composerActions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.attachBtn {
+  padding: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: var(--fg-3);
+  display: flex;
+  align-items: center;
+  transition: color 120ms;
+}
+
+.attachBtn:hover {
+  color: var(--fg-2);
+}
+
+.fileInput {
+  display: none;
+}
+
+.sendBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 16px;
+  border-radius: 8px;
+  border: none;
+  background: var(--bg-quiet);
+  color: var(--fg-3);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: not-allowed;
+  transition: background 120ms, color 120ms;
+}
+
+.sendBtnActive {
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+
+.footer {
+  text-align: center;
+  font-size: 11px;
+  color: var(--fg-3);
+  margin-top: 10px;
+  font-family: var(--font-sans);
+}

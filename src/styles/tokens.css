@@ -1,0 +1,78 @@
+/* Design tokens — ported from prototype colors_and_type.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  /* ── Palette ─────────────────────────────────────── */
+  --hl-teal-900: #062E3A;
+  --hl-teal-800: #0A4A5C;
+  --hl-teal-700: #0F6479;
+  --hl-teal-600: #1A7F96;
+  --hl-teal-500: #2196AF;
+  --hl-teal-400: #42B0C7;
+  --hl-teal-200: #A8DCE8;
+  --hl-teal-100: #D4EEF4;
+  --hl-teal-50:  #EBF7FA;
+
+  --hl-warm-900: #1F1E1B;
+  --hl-warm-800: #29261b;
+  --hl-warm-700: #3D3D38;
+  --hl-warm-600: #5C5B54;
+  --hl-warm-500: #6B6A60;
+  --hl-warm-400: #8C8B80;
+  --hl-warm-300: #B8B4A4;
+  --hl-warm-200: #D4D0C0;
+  --hl-warm-100: #EAE7DC;
+  --hl-warm-50:  #F6F4EF;
+
+  /* ── Semantic tokens — light mode ───────────────── */
+  --bg:          var(--hl-warm-50);
+  --bg-raised:   #FFFFFF;
+  --bg-quiet:    #F0EDE5;
+
+  --fg:          var(--hl-warm-900);
+  --fg-1:        var(--hl-warm-700);
+  --fg-2:        var(--hl-warm-600);
+  --fg-3:        var(--hl-warm-400);
+
+  --border:        var(--hl-warm-200);
+  --border-strong: var(--hl-warm-400);
+  --accent:        var(--hl-teal-700);
+  --accent-hover:  var(--hl-teal-800);
+
+  /* ── Status colours ──────────────────────────────── */
+  --hl-success: #5B8A6B;
+  --hl-warning: #C28A3D;
+  --hl-danger:  #B0463C;
+  --hl-info:    #4A6C8C;
+  --hl-ink:     var(--hl-warm-900);
+
+  /* ── Severity palette ────────────────────────────── */
+  --sev-critical:   #B0463C;   /* FinProms — red wavy */
+  --sev-important:  #C28A3D;   /* Brand required — amber solid */
+  --sev-practice:   #7B68C8;   /* Good practice — soft purple dashed */
+  --sev-conversion: #3A7FBF;   /* Better conversion — blue dashed */
+  --sev-optional:   #9A9A9A;   /* Optional — grey dashed */
+
+  /* ── Purple scale (good-practice) ───────────────── */
+  --hl-purple-700: #5E4FAA;
+  --hl-purple-500: #7B68C8;
+  --hl-purple-200: #C4BBE8;
+  --hl-purple-50:  #F0EEFB;
+
+  /* ── Extra teal steps ────────────────────────────── */
+  --hl-teal-300: #4FA1B3;
+
+  /* ── Typography ──────────────────────────────────── */
+  --font-serif:  'Lora', Georgia, serif;
+  --font-sans:   'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono:   'JetBrains Mono', 'Fira Code', monospace;
+
+  /* ── Shadows ─────────────────────────────────────── */
+  --shadow-sm:   0 1px 3px rgba(31, 30, 27, 0.08);
+  --shadow-md:   0 4px 12px rgba(31, 30, 27, 0.10);
+  --shadow-lg:   0 12px 40px rgba(31, 30, 27, 0.14);
+
+  /* ── Motion ──────────────────────────────────────── */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+}

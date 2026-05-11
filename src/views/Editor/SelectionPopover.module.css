@@ -1,0 +1,231 @@
+/* ── Container ──────────────────────────────────────────────────────────── */
+
+.popover {
+  position: fixed;
+  z-index: 300;
+  width: 440px;
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  transition: box-shadow 200ms;
+
+  /* Entrance */
+  animation: pop-in 140ms var(--ease-standard);
+}
+
+.expanded {
+  box-shadow: var(--shadow-lg);
+}
+
+@keyframes pop-in {
+  from { opacity: 0; transform: translateY(6px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0)  scale(1);    }
+}
+
+/* ── Input row ──────────────────────────────────────────────────────────── */
+
+.inputRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 8px 0 12px;
+}
+
+.sparkle {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: var(--fg);
+  min-width: 0;
+}
+
+.input::placeholder {
+  color: var(--fg-3);
+}
+
+.send {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  border: none;
+  background: var(--bg-quiet);
+  color: var(--fg-3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: not-allowed;
+  flex-shrink: 0;
+  transition: background 120ms, color 120ms;
+}
+
+.sendActive {
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
+
+/* ── Expanded panel ─────────────────────────────────────────────────────── */
+
+.expandedPanel {
+  display: flex;
+  flex-direction: column;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 11px 12px 10px;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.panelTitle {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--fg);
+  font-family: var(--font-sans);
+}
+
+.panelPreview {
+  font-size: 11px;
+  color: var(--fg-3);
+  font-family: var(--font-sans);
+  flex: 1;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-style: italic;
+}
+
+.dismiss {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--fg-3);
+  display: flex;
+  padding: 3px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.dismiss:hover { color: var(--fg-2); }
+
+.optionList {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Skeleton rows ──────────────────────────────────────────────────────── */
+
+.skeletonRow {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  animation: reveal-row 220ms var(--ease-standard) both;
+}
+
+.skeletonRow:last-child {
+  border-bottom: none;
+}
+
+.skeletonLabel {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--fg-3);
+  font-family: var(--font-sans);
+  margin-bottom: 8px;
+}
+
+.skeletonBars {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.skeletonBar {
+  height: 11px;
+  border-radius: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--hl-warm-100) 25%,
+    var(--hl-warm-200) 50%,
+    var(--hl-warm-100) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.6s linear infinite;
+}
+
+/* ── Result rows ────────────────────────────────────────────────────────── */
+
+.resultRow {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  animation: reveal-row 200ms var(--ease-standard) both;
+}
+
+.resultRow:last-child {
+  border-bottom: none;
+}
+
+.resultMeta {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 6px;
+}
+
+.resultStyle {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-family: var(--font-sans);
+}
+
+.resultDesc {
+  font-size: 10px;
+  color: var(--fg-3);
+  font-family: var(--font-sans);
+  flex: 1;
+}
+
+.useBtn {
+  padding: 3px 10px;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--fg-2);
+  font-size: 11px;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: border-color 110ms, color 110ms, background 110ms;
+  flex-shrink: 0;
+}
+
+.useBtn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--hl-teal-50);
+}
+
+.resultContent {
+  font-size: 13px;
+  color: var(--fg-1);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+  margin: 0;
+}

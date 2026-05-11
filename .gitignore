@@ -1,0 +1,60 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+dist-ssr/
+build/
+.output/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+.env.production
+*.pem
+*.key
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test output
+coverage/
+playwright-report/
+test-results/
+.playwright/
+
+# Editor & OS
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# TypeScript
+*.tsbuildinfo
+
+# Vite
+.vite/
+
+# AWS / CDK (for future infra work in this repo)
+cdk.out/
+cdk.context.json
+.aws-sam/
+
+# Scraps / prototypes (kept locally, not committed)
+scraps/
+Copywriter.html
+tweaks-panel.jsx
+colors_and_type.css

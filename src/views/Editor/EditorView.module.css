@@ -1,0 +1,227 @@
+.shell {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* ── Toolbar ── */
+
+.toolbar {
+  height: 44px;
+  flex-shrink: 0;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  gap: 6px;
+}
+
+.toolbarDivider {
+  width: 1px;
+  height: 16px;
+  background: var(--border);
+  flex-shrink: 0;
+  margin: 0 2px;
+}
+
+/* ── Tabs ── */
+
+.tabs {
+  display: flex;
+  gap: 1px;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  color: var(--fg-3);
+  font-size: 12px;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: all 100ms;
+}
+
+.tab:hover {
+  background: var(--bg-quiet);
+  color: var(--fg-2);
+}
+
+.tabActive {
+  background: var(--bg-quiet);
+  color: var(--fg);
+  font-weight: 500;
+}
+
+/* ── Issue counts ── */
+
+.counts {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.countFca {
+  font-size: 11px;
+  color: #B0463C;
+  font-family: var(--font-sans);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.countFca::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: #B0463C;
+  flex-shrink: 0;
+}
+
+.countStyle {
+  font-size: 11px;
+  color: var(--hl-purple-700);
+  font-family: var(--font-sans);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.countStyle::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--hl-purple-500);
+  flex-shrink: 0;
+}
+
+/* ── Right actions ── */
+
+.toolbarRight {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* AI refine toggle */
+.aiRefineBtn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--fg-2);
+  font-size: 11px;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: all 120ms;
+}
+
+.aiRefineBtn:hover {
+  border-color: var(--hl-teal-200);
+  color: var(--accent);
+  background: var(--hl-teal-50);
+}
+
+.aiRefineBtnActive {
+  border-color: var(--hl-teal-200);
+  background: var(--hl-teal-50);
+  color: var(--accent);
+}
+
+/* Integration stubs */
+.integrationBtn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--fg-2);
+  font-size: 11px;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: all 120ms;
+}
+
+.integrationBtn:hover {
+  background: var(--bg-raised);
+  color: var(--fg-1);
+}
+
+/* Review button */
+.reviewBtn {
+  padding: 5px 14px;
+  border-radius: 7px;
+  border: 1px solid var(--accent);
+  background: transparent;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 500;
+  font-family: var(--font-sans);
+  cursor: pointer;
+  transition: all 150ms;
+}
+
+.reviewBtn:hover:not(:disabled) {
+  background: var(--accent);
+  color: #fff;
+}
+
+.reviewBtnRunning {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ── Thinking strip ── */
+
+.thinkingStrip {
+  padding: 6px 16px;
+  background: var(--hl-teal-50);
+  border-bottom: 1px solid var(--hl-teal-100);
+  font-size: 12px;
+  color: var(--hl-teal-700);
+  font-family: var(--font-sans);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.thinkingDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--hl-teal-500);
+  animation: pulse 1.4s ease-in-out infinite;
+  flex-shrink: 0;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.3; }
+}
+
+/* ── Panes ── */
+
+.panes {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+  overflow: hidden;
+}

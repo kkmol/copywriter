@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" width="320" height="64">
+  
+  
+  <g transform="translate(8 12)" fill="none" stroke="#0F6479" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    
+    <path d="M6 32 C 6 22, 12 18, 18 18 L 28 18 L 30 12 L 33 18 L 38 18 C 42 18, 44 22, 44 26 L 44 38 C 44 40, 42 42, 40 42 L 36 42 L 36 32 L 14 32 L 14 42 L 10 42 C 8 42, 6 40, 6 38 Z"></path>
+    
+    <path d="M28 18 L 27 12"></path>
+    
+    <circle cx="34" cy="22" r="0.9" fill="#0F6479" stroke="none"></circle>
+  </g>
+  <text x="64" y="44" class="wm">hidden llama</text>
+</svg>
